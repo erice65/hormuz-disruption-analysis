@@ -70,7 +70,7 @@ The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2
 
 ## Notebook
 - [View the analysis notebook in Google Colab](https://colab.research.google.com/drive/1C4shdiDIhVQuPpuFFh5VXS8Hbb9uD2oy?usp=sharing)
-- A copy (`Hormuz_Disruption_Analysis.ipynb`) is also included in this repository.
+- A copy ([`Hormuz_Disruption_Analysis.ipynb`](https://github.com/erice65/hormuz-disruption-analysis/blob/main/python/Hormuz_Disruption_Analysis.ipynb)) is also included in this repository.
 
 ## Reproducing
 1. Download the Kaggle dataset (link above) into a `data/` folder.
