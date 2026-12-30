@@ -1,5 +1,5 @@
 # Hormuz Disruption Analysis: Chokepoint Traffic, Substitution & Cost
-Analyzed how the 2026 Strait of Hormuz closure cut tanker traffic by ~90%, triggering a temporary shift to alternate routes, and spread into higher oil prices and lower cargo volumes across major global chokepoints.
+Analyzed how the 2026 Strait of Hormuz closure cut tanker traffic by ~90%, triggered a temporary shift to alternate routes, and spread into higher oil prices and lower cargo volumes across major global chokepoints.
 
 ## Tools 
 - Python
@@ -18,3 +18,63 @@ Analyzed how the 2026 Strait of Hormuz closure cut tanker traffic by ~90%, trigg
 ## Dashboard
 [View on Tableau Public](https://public.tableau.com/views/HormuzDisruptionAnalysis/Dashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 [<img width="2880" height="1726" alt="dashboard" src="https://github.com/user-attachments/assets/4cf765f9-db9c-480a-8a0a-b1efde6ae9f8" />](https://public.tableau.com/app/profile/eric.escalera.lua/viz/HormuzDisruptionAnalysis/Dashboard?publish=yes)
+
+## Background
+The Strait of Hormuz is the world's most important oil chokepoint. In 2024, about 20 million barrels per day of oil passed through it, roughly 20% of global petroleum consumption and more than a quarter of seaborne oil trade. Only Saudi Arabia and the UAE have pipelines that bypass the strait, with an estimated ~2.6M b/d of available capacity, so about 87% of Hormuz oil has no alternate route (my calculation from [EIA figures](https://www.eia.gov/todayinenergy/detail.php?id=65504)). Around 84% of the crude passing through the strait in 2024 went to Asian markets, led by China, India, Japan, and South Korea.
+
+The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2026** briefly reopened the strait to limited traffic before collapsing on **Jul 8, 2026** ([CFR](https://www.cfr.org/articles/strait-hormuz-us-iran-maritime-flash-point)).
+
+**Questions:**
+1. How severe and persistent was the disruption at Hormuz?
+2. Did shipping shift to alternate routes, and did those routes replace the lost supply?
+3. Which regions absorbed the loss?
+4. What did it cost, in oil prices, supply chain pressure, and freight rates?
+5. Did the disruption spread beyond oil into broader trade?
+
+## Method
+- **Baseline:** 2026 compared to the same calendar weeks of 2025, which avoids seasonality (e.g., Arctic routes) and earlier disruptions (COVID, the 2023–24 Red Sea crisis).
+- **Phases:** pre-war (weeks 1–8), early war (10–24), ceasefire (25–28), late war (29–51). Week 9 is excluded from traffic phases because it contains both pre-war and war days.
+- **Pre-war adjustment (difference-in-differences):** each chokepoint's 2026 vs. 2025 gap in the pre-war weeks is subtracted from its war-period gap, separating the war's effect from trends already underway.
+- **Counts vs. tonnage:** transit counts treat every ship equally; PortWatch's estimated tonnage (payload utilization × deadweight tonnage, inferred from AIS draft) shows how much was actually carried.
+- **Cost measures:** weekly Brent averages against the pre-war level, monthly GSCPI, and Drewry container rates as a reference.
+
+## Key Findings
+1. **Hormuz closure was near-total and persistent.** Tanker transits fell ~87% (≈48 fewer per day) and tanker tonnage ~90%, with cargo traffic down a similar 85–90%. Traffic briefly returned during the ceasefire (~30% of normal tonnage) but has not recovered since it collapsed.
+2. **Substitute routes surged briefly and replaced only a small share.** Yucatan, Cape of Good Hope, and Panama tanker traffic rose in the early war (at most ≈+12 tankers/day combined vs. ≈48 lost at Hormuz) but returned close to 2025 levels by the late war. The Cape surge was mostly in ship counts (+26%) rather than oil carried (+8%), and the data did not support large-scale rerouting of Saudi oil via the Red Sea.
+3. **Asia absorbed the supply loss.** Malacca Strait tanker transits stayed ~15–17 per day below adjusted 2025 levels all year (~20%), while tanker tonnage fell 31–37%, meaning the largest, fully loaded tankers carrying Gulf crude to Asia were disproportionately lost.
+4. **Oil prices tracked access to the strait.** Brent averaged ~50% above its pre-war level in the early war, eased to ~14% during the ceasefire, and rose to ~44% in the late war (peak ~$111/bbl). The GSCPI jumped from ~+0.6 to ~+1.7 standard deviations and remained elevated, though both had already been rising before the war.
+5. **The disruption spread to non-oil trade in the late war.** Cargo tonnage fell 16–23% on major routes (Malacca, Cape of Good Hope, Panama, Bab el-Mandeb) in the second half of 2026, while container freight rates roughly doubled from mid-May onward (Drewry WCI). This is consistent with higher shipping costs reducing trade, though other 2026 factors may also contribute.
+
+## Disruption Playbook: What a Supply Chain Team Should Watch
+| Signal | What it means | Response |
+|---|---|---|
+| Chokepoint traffic drops more than 25% below adjusted baseline | Disruption underway | Map supplier and lane exposure to that chokepoint |
+| Alternate routes rise, but tonnage rises less than ship counts | Rerouting is partial; supply is not fully replaced | Do not assume lead times will normalize; plan for loss, not just delay |
+| Oil prices spike and ease with access to the strait | Energy and input costs follow the conflict | Review energy-linked contracts and surcharges; consider hedging |
+| Container freight rates climb weeks later and stay high | Delayed cost pass-through to all shipped goods | Expect higher landed costs on non-oil inputs; revisit budgets and reorder points |
+| Cargo tonnage falls on routes far from the chokepoint | The shock is spreading into broader trade | Increase safety stock for affected inputs; qualify secondary suppliers |
+
+## Limitations
+- **AIS gaps:** ships that switch off their transponders (common in conflict zones) aren't counted, so measured drops at Hormuz may overstate the true decline.
+- **Estimated tonnage:** capacity is PortWatch's model estimate from AIS draft data, not measured cargo weight.
+- **Baseline:** 2025 Hormuz traffic dipped after week 40, which makes the late-war effect look smaller than it was. The pre-war adjustment assumes pre-war gaps would have continued without the war.
+- **Double counting:** one ship can pass several chokepoints (e.g., Yucatan and Panama), so gains across routes can't simply be added together.
+- **Correlation, not causation:** price and cargo trends coincide with the war, but other 2026 factors may contribute.
+- **Status thresholds** on the dashboard (±10%, −25%) are judgment-based cutoffs.
+
+## Future Work
+- Compare weekly freight rate indices to cargo tonnage to separate cost-driven from demand-driven declines
+- Country-level exposure: Gulf exporters with pipeline bypasses (Saudi Arabia, UAE) vs. without (Kuwait, Iraq, Qatar)
+- Comparative case study with the 2023–24 Red Sea attacks and Panama Canal drought
+- Automated weekly refresh pulling directly from the IMF PortWatch API
+
+## Notebook
+- [View the analysis notebook in Google Colab](https://colab.research.google.com/drive/1C4shdiDIhVQuPpuFFh5VXS8Hbb9uD2oy?usp=sharing)
+- A copy (`Hormuz_Disruption_Analysis.ipynb`) is also included in this repository.
+
+## Reproducing
+1. Download the Kaggle dataset (link above) into a `data/` folder.
+2. Download Brent front-month futures (BRN00) from MarketWatch for Dec 2025 – Dec 2026 and save as `data/brent.csv`.
+3. Update the file paths in the notebook's import cell and run all cells.
+
+*Raw data files are not included in this repository: the Kaggle dataset's license is listed as "Other" without further terms, and MarketWatch data is for personal use.*
