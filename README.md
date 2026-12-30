@@ -62,7 +62,7 @@ The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2
 - **Correlation, not causation:** price and cargo trends coincide with the war, but other 2026 factors may contribute.
 - **Status thresholds** on the dashboard (±10%, −25%) are judgment-based cutoffs.
 
-## Future Work
+## Improvements
 - Compare weekly freight rate indices to cargo tonnage to separate cost-driven from demand-driven declines
 - Country-level exposure: Gulf exporters with pipeline bypasses (Saudi Arabia, UAE) vs. without (Kuwait, Iraq, Qatar)
 - Comparative case study with the 2023–24 Red Sea attacks and Panama Canal drought
