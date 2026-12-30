@@ -17,4 +17,4 @@ Analyzed how the 2026 Strait of Hormuz closure cut tanker traffic by ~90%, trigg
 
 ## Dashboard
 [View on Tableau Public](https://public.tableau.com/views/HormuzDisruptionAnalysis/Dashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-<img width="2880" height="1726" alt="dashboard" src="https://github.com/user-attachments/assets/4cf765f9-db9c-480a-8a0a-b1efde6ae9f8" />
+[<img width="2880" height="1726" alt="dashboard" src="https://github.com/user-attachments/assets/4cf765f9-db9c-480a-8a0a-b1efde6ae9f8" />](https://public.tableau.com/app/profile/eric.escalera.lua/viz/HormuzDisruptionAnalysis/Dashboard?publish=yes)
