@@ -37,6 +37,7 @@ The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2
 - **Pre-war adjustment (difference-in-differences):** each chokepoint's 2026 vs. 2025 gap in the pre-war weeks is subtracted from its war-period gap, separating the war's effect from trends already underway.
 - **Counts vs. tonnage:** transit counts treat every ship equally; PortWatch's estimated tonnage (payload utilization × deadweight tonnage, inferred from AIS draft) shows how much was actually carried.
 - **Cost measures:** weekly Brent averages against the pre-war level, monthly GSCPI, and Drewry container rates as a reference.
+- For Brent, week 9 is counted as pre-war, since its trading days (Feb 23–27) all fall before the war began.
 
 ## Key Findings
 1. **Hormuz closure was near-total and persistent.** Tanker transits fell ~87% (≈48 fewer per day) and tanker tonnage ~90%, with cargo traffic down a similar 85–90%. Traffic briefly returned during the ceasefire (~30% of normal tonnage) but has not recovered since it collapsed.
@@ -74,7 +75,7 @@ The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2
 
 ## Reproducing
 1. Download the Kaggle dataset (link above) into a `data/` folder.
-2. Download Brent front-month futures (BRN00) from MarketWatch for Dec 2025 – Dec 2026 and save as `data/brent.csv`.
+2. Download Brent front-month futures (BRN00) from MarketWatch for Dec 2025 – Dec 2026 and save as `FUTURE_UK_IFEU_BRN00.csv`.
 3. Update the file paths in the notebook's import cell and run all cells.
 
 *Raw data files are not included in this repository: the Kaggle dataset's license is listed as "Other" without further terms, and MarketWatch data is for personal use.*
