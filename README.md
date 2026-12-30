@@ -50,7 +50,7 @@ The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2
 |---|---|---|
 | Chokepoint traffic drops more than 25% below adjusted baseline | Disruption underway | Map supplier and lane exposure to that chokepoint |
 | Alternate routes rise, but tonnage rises less than ship counts | Rerouting is partial; supply is not fully replaced | Do not assume lead times will normalize; plan for loss, not just delay |
-| Oil prices spike and ease with access to the strait | Energy and input costs follow the conflict | Review energy-linked contracts and surcharges; consider hedging |
+| Oil prices spike and ease with access to the strait | Energy and input costs follow the conflict | Review energy-linked contracts and surcharges |
 | Container freight rates climb weeks later and stay high | Delayed cost pass-through to all shipped goods | Expect higher landed costs on non-oil inputs; revisit budgets and reorder points |
 | Cargo tonnage falls on routes far from the chokepoint | The shock is spreading into broader trade | Increase safety stock for affected inputs; qualify secondary suppliers |
 
