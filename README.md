@@ -2,9 +2,9 @@
 Analyzed how the 2026 Strait of Hormuz closure cut tanker traffic by ~90%, triggered a temporary shift to alternate routes, and spread into higher oil prices and lower cargo volumes across major global chokepoints.
 
 ## Tools 
-- Python
-- SQL (DuckDB-Python)
-- Tableau
+- Python (pandas, matplotlib) in Google Colab
+- SQL (DuckDB): CTEs, window functions, conditional aggregation
+- Tableau Public: parameters, parameter actions, calculated fields, maps
 
 ## Data
 
