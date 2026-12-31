@@ -51,8 +51,13 @@ The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was f
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/3d663724-d368-4626-b6d0-997b43dfc182" />
 
-4. **Oil prices tracked access to the strait.** Brent averaged ~50% above its pre-war level in the early war, eased to ~14% during the ceasefire, and rose to ~44% in the late war (peak ~$111/bbl). The GSCPI jumped from ~+0.6 to ~+1.7 standard deviations and remained elevated, though both had already been rising before the war.
-5. **The disruption spread to non-oil trade in the late war.** Cargo tonnage fell 16–23% on major routes (Malacca, Cape of Good Hope, Panama, Bab el-Mandeb) in the second half of 2026, while container freight rates roughly doubled from mid-May onward (Drewry WCI). This is consistent with higher shipping costs reducing trade, though other 2026 factors may also contribute.
+4. **Oil prices tracked access to the strait.** Brent averaged ~50% above its pre-war level in the early war, eased to ~14% during the June ceasefire, and rose to ~44% in the late war (peak ~$111/bbl), though prices were already rising before the war.
+
+<img width="100%" src="https://github.com/user-attachments/assets/da1840f2-e8c4-4fd8-b28e-483185bcff55" />
+
+5. **Global supply chain pressure rose sharply and stayed elevated.** The NY Fed's GSCPI held within about ±0.35 standard deviations of its historical average through most of 2025, rose to ~+0.5 by December 2025, then nearly tripled to ~+1.7 by April 2026. It eased to just under +1 during the June ceasefire and has stayed between +1 and +1.5 since, with a slight downward trend. The war compounded pressure that was already building, rather than causing it alone. For reference, the index peaked above +4 during COVID.
+
+6. **The disruption spread to non-oil trade in the late war.** Cargo tonnage fell 16–23% on major routes (Malacca, Cape of Good Hope, Panama, Bab el-Mandeb) in the second half of 2026, while container freight rates roughly doubled from mid-May onward (Drewry WCI). This is consistent with higher shipping costs reducing trade, though other 2026 factors may also contribute.
 
 ## Disruption Playbook: What a Supply Chain Team Should Watch
 | Signal | What it means | Response |
