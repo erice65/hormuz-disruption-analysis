@@ -16,13 +16,13 @@ Analyzed how the 2026 Strait of Hormuz closure cut tanker traffic by ~90%, trigg
 | Container freight rates (referenced only) | Drewry World Container Index | [Drewry's interactive chart, accessed Dec 28, 2026](https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry) | Approximate values cited in text |
 
 ## Dashboard
-[View on Tableau Public](https://public.tableau.com/views/HormuzDisruptionAnalysis/Dashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-[<img width="2880" height="1726" alt="dashboard" src="https://github.com/user-attachments/assets/4cf765f9-db9c-480a-8a0a-b1efde6ae9f8" />](https://public.tableau.com/app/profile/eric.escalera.lua/viz/HormuzDisruptionAnalysis/Dashboard?publish=yes)
+[View on Tableau Public](https://public.tableau.com/app/profile/eric.escalera.lua/viz/HormuzDisruptionAnalysis/Dashboard)
+[<img width="100%" alt="Hormuz Disruption Analysis dashboard" src="https://github.com/user-attachments/assets/4cf765f9-db9c-480a-8a0a-b1efde6ae9f8" />](https://public.tableau.com/app/profile/eric.escalera.lua/viz/HormuzDisruptionAnalysis/Dashboard)
 
 ## Background
 The Strait of Hormuz is the world's most important oil chokepoint. In 2024, about 20 million barrels per day of oil passed through it, roughly 20% of global petroleum consumption and more than a quarter of seaborne oil trade. Only Saudi Arabia and the UAE have pipelines that bypass the strait, with an estimated ~2.6M b/d of available capacity, so about 87% of Hormuz oil has no alternate route (my calculation from [EIA figures](https://www.eia.gov/todayinenergy/detail.php?id=65504)). Around 84% of the crude passing through the strait in 2024 went to Asian markets, led by China, India, Japan, and South Korea.
 
-The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2026** briefly reopened the strait to limited traffic before collapsing on **Jul 8, 2026** ([CFR](https://www.cfr.org/articles/strait-hormuz-us-iran-maritime-flash-point)).
+The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was followed by a U.S. naval blockade of Iranian ports from **Apr 13**. The Islamabad Memorandum, signed **Jun 17**, reopened the strait to limited traffic, but it collapsed on **Jul 8**, and the blockade returned on **Jul 14** ([hormuz.now timeline](https://hormuz.now/timeline), [CFR](https://www.cfr.org/articles/strait-hormuz-us-iran-maritime-flash-point)).
 
 **Questions:**
 1. How severe and persistent was the disruption at Hormuz?
@@ -33,12 +33,12 @@ The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2
 
 ## Method
 - **Baseline:** 2026 compared to the same calendar weeks of 2025, which avoids seasonality (e.g., Arctic routes) and earlier disruptions (COVID, the 2023–24 Red Sea crisis).
-- **Phases:** pre-war (weeks 1–8), early war (10–24), ceasefire (25–28), late war (29–51). Week 9 is excluded from traffic phases because it contains both pre-war and war days.
+- **Phases:** pre-war (weeks 1–8), early war (10–24), June ceasefire (25–28), late war (29–51, beginning with the blockade's return on Jul 14). Week 9 is excluded from traffic phases because it contains both pre-war and war days.
 - **Pre-war adjustment (difference-in-differences):** each chokepoint's 2026 vs. 2025 gap in the pre-war weeks is subtracted from its war-period gap, separating the war's effect from trends already underway.
 - **Counts vs. tonnage:** transit counts treat every ship equally; PortWatch's estimated tonnage (payload utilization × deadweight tonnage, inferred from AIS draft) shows how much was actually carried.
 - **Cost measures:** weekly Brent averages against the pre-war level, monthly GSCPI, and Drewry container rates as a reference.
-- For Brent, week 9 is counted as pre-war, since its trading days (Feb 23–27) all fall before the war began.
-
+- **Brent week 9:** counted as pre-war, since its trading days (Feb 23–27) all fall before the war began.
+  
 ## Key Findings
 1. **Hormuz closure was near-total and persistent.** Tanker transits fell ~87% (≈48 fewer per day) and tanker tonnage ~90%, with cargo traffic down a similar 85–90%. Traffic briefly returned during the ceasefire (~30% of normal tonnage) but has not recovered since it collapsed.
 2. **Substitute routes surged briefly and replaced only a small share.** Yucatan, Cape of Good Hope, and Panama tanker traffic rose in the early war (at most ≈+12 tankers/day combined vs. ≈48 lost at Hormuz) but returned close to 2025 levels by the late war. The Cape surge was mostly in ship counts (+26%) rather than oil carried (+8%), and the data did not support large-scale rerouting of Saudi oil via the Red Sea.
@@ -58,9 +58,9 @@ The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2
 ## Limitations
 - **AIS gaps:** ships that switch off their transponders (common in conflict zones) aren't counted, so measured drops at Hormuz may overstate the true decline.
 - **Estimated tonnage:** capacity is PortWatch's model estimate from AIS draft data, not measured cargo weight.
-- **Baseline:** 2025 Hormuz traffic dipped after week 40, which makes the late-war effect look smaller than it was. The pre-war adjustment assumes pre-war gaps would have continued without the war.
+- **Baseline:** Hormuz traffic was already declining in late 2025 (PortWatch averaged ~55 transits/day in Dec 2025 vs. a pre-crisis average of ~85), so the 2025 baseline is lower than normal in its final weeks, which makes the late-war effect look smaller than it was. The pre-war adjustment also assumes pre-war gaps would have continued without the war.
 - **Double counting:** one ship can pass several chokepoints (e.g., Yucatan and Panama), so gains across routes can't simply be added together.
-- **Correlation, not causation:** price and cargo trends coincide with the war, but other 2026 factors may contribute.
+- **Correlation, not causation:** price and cargo trends coincide with the war, but other 2026 factors also contributed (e.g., the IEA's record 426M-barrel emergency oil stock release in March likely dampened Brent prices).
 - **Status thresholds** on the dashboard (±10%, −25%) are judgment-based cutoffs.
 
 ## Improvements
@@ -75,7 +75,7 @@ The 2026 conflict began on **Feb 28, 2026**. A U.S.–Iran ceasefire in **June 2
 
 ## Reproducing
 1. Download the Kaggle dataset (link above) into a `data/` folder.
-2. Download Brent front-month futures (BRN00) from MarketWatch for Dec 2025 – Dec 2026 and save as `FUTURE_UK_IFEU_BRN00.csv`.
+2. Download Brent front-month futures (BRN00) from MarketWatch for Dec 2025 – Dec 2026 and save as `data/FUTURE_UK_IFEU_BRN00.csv`.
 3. Update the file paths in the notebook's import cell and run all cells.
 
 *Raw data files are not included in this repository: the Kaggle dataset's license is listed as "Other" without further terms, and MarketWatch data is for personal use.*
