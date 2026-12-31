@@ -49,13 +49,16 @@ The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was f
 <p align="center">
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/8375b112-cb26-4e15-8c66-cfc4dbf27cba" />
 </p>
-3. **Asia absorbed the supply loss.** Malacca Strait tanker transits stayed ~15–17 per day below adjusted 2025 levels all year (~20%), while tanker tonnage fell 31–37%, meaning the largest, fully loaded tankers carrying Gulf crude to Asia were disproportionately lost.
 
+3. **Asia absorbed the supply loss.** Malacca Strait tanker transits stayed ~15–17 per day below adjusted 2025 levels all year (~20%), while tanker tonnage fell 31–37%, meaning the largest, fully loaded tankers carrying Gulf crude to Asia were disproportionately lost.
+<p align="center">
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/3d663724-d368-4626-b6d0-997b43dfc182" />
+</p>
 
 4. **Oil prices tracked access to the strait.** Brent averaged ~50% above its pre-war level in the early war, eased to ~14% during the June ceasefire, and rose to ~44% in the late war (peak ~$111/bbl), though prices were already rising before the war.
-
+<p align="center">
 <img width="50%" src="https://github.com/user-attachments/assets/da1840f2-e8c4-4fd8-b28e-483185bcff55" />
+</p>
 
 5. **Global supply chain pressure rose sharply and stayed elevated.** The NY Fed's GSCPI held within about ±0.35 standard deviations of its historical average through most of 2025, rose to ~+0.5 by December 2025, then nearly tripled to ~+1.7 by April 2026. It eased to just under +1 during the June ceasefire and has stayed between +1 and +1.5 since, with a slight downward trend. The war compounded pressure that was already building, rather than causing it alone. For reference, the index peaked above +4 during COVID.
 
