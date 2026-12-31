@@ -44,7 +44,7 @@ The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was f
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/ad97ef8f-31a5-4d3c-8d6a-6940641ef557" />
 </p>
 
-1. **Hormuz closure was near-total and persistent.** Tanker transits fell ~87% (≈48 fewer per day) and tanker tonnage ~90%, with cargo traffic down a similar 85–90%. Traffic briefly returned during the ceasefire (~30% of normal tonnage) but has not recovered since it collapsed.
+1. **Hormuz closure was near-total and persistent.** Tanker transits fell ~87% (≈48 fewer per day) and tanker tonnage ~90%, with cargo traffic down a similar 85–90%. Traffic briefly returned during the June ceasefire (~30% of normal tonnage) but has not recovered since it collapsed.
 2. **Substitute routes surged briefly and replaced only a small share.** Yucatan, Cape of Good Hope, and Panama tanker traffic rose in the early war (at most ≈+12 tankers/day combined vs. ≈48 lost at Hormuz) but returned close to 2025 levels by the late war. The Cape surge was mostly in ship counts (+26%) rather than oil carried (+8%), and the data did not support large-scale rerouting of Saudi oil via the Red Sea.
 <p align="center">
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/8375b112-cb26-4e15-8c66-cfc4dbf27cba" />
