@@ -36,7 +36,7 @@ The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was f
 - **Phases:** pre-war (weeks 1–8), early war (10–24), June ceasefire (25–28), late war (29–51, beginning with the blockade's return on Jul 14). Week 9 is excluded from traffic phases because it contains both pre-war and war days.
 - **Pre-war adjustment (difference-in-differences):** each chokepoint's 2026 vs. 2025 gap in the pre-war weeks is subtracted from its war-period gap, separating the war's effect from trends already underway.
 - **Counts vs. tonnage:** transit counts treat every ship equally; PortWatch's estimated tonnage (payload utilization × deadweight tonnage, inferred from AIS draft) shows how much was actually carried.
-- **Cost measures:** weekly Brent averages against the pre-war level, monthly GSCPI, and Drewry container rates as a reference.
+- **Cost measures:** weekly Brent averages against the pre-war level; the NY Fed's monthly **Global Supply Chain Pressure Index (GSCPI)**, which combines shipping costs (e.g., Baltic Dry Index, container rates, airfreight) with manufacturing survey data (delivery times, backlogs, inventories) and is measured in standard deviations from its historical average (0 = normal); and Drewry container rates as a reference.
 - **Brent week 9:** counted as pre-war, since its trading days (Feb 23–27) all fall before the war began.
   
 ## Key Findings
@@ -72,6 +72,7 @@ The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was f
 | Oil prices spike and ease with access to the strait | Energy and input costs follow the conflict | Review energy-linked contracts and surcharges |
 | Container freight rates climb weeks later and stay high | Delayed cost pass-through to all shipped goods | Expect higher landed costs on non-oil inputs; revisit budgets and reorder points |
 | Cargo tonnage falls on routes far from the chokepoint | The shock is spreading into broader trade | Increase safety stock for affected inputs; qualify secondary suppliers |
+| GSCPI stays above +1 for several months | Delays and cost pressure are broad, not limited to one route | Monitor supplier on-time delivery across all regions; build lead-time buffers into reorder points |
 
 ## Limitations
 - **AIS gaps:** ships that switch off their transponders (common in conflict zones) aren't counted, so measured drops at Hormuz may overstate the true decline.
@@ -80,6 +81,7 @@ The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was f
 - **Double counting:** one ship can pass several chokepoints (e.g., Yucatan and Panama), so gains across routes can't simply be added together.
 - **Correlation, not causation:** price and cargo trends coincide with the war, but other 2026 factors also contributed (e.g., the IEA's record 426M-barrel emergency oil stock release in March likely dampened Brent prices).
 - **Status thresholds** on the dashboard (±10%, −25%) are judgment-based cutoffs.
+- **GSCPI is monthly, global, and revised:** it can't show week-level reactions or single out the war's effect, and past readings can change as underlying data is revised.
 
 ## Improvements
 - Compare weekly freight rate indices to cargo tonnage to separate cost-driven from demand-driven declines
