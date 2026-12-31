@@ -45,15 +45,15 @@ The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was f
 1. **Hormuz closure was near-total and persistent.** Tanker transits fell ~87% (≈48 fewer per day) and tanker tonnage ~90%, with cargo traffic down a similar 85–90%. Traffic briefly returned during the ceasefire (~30% of normal tonnage) but has not recovered since it collapsed.
 2. **Substitute routes surged briefly and replaced only a small share.** Yucatan, Cape of Good Hope, and Panama tanker traffic rose in the early war (at most ≈+12 tankers/day combined vs. ≈48 lost at Hormuz) but returned close to 2025 levels by the late war. The Cape surge was mostly in ship counts (+26%) rather than oil carried (+8%), and the data did not support large-scale rerouting of Saudi oil via the Red Sea.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8375b112-cb26-4e15-8c66-cfc4dbf27cba" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8375b112-cb26-4e15-8c66-cfc4dbf27cba" />
 
 3. **Asia absorbed the supply loss.** Malacca Strait tanker transits stayed ~15–17 per day below adjusted 2025 levels all year (~20%), while tanker tonnage fell 31–37%, meaning the largest, fully loaded tankers carrying Gulf crude to Asia were disproportionately lost.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3d663724-d368-4626-b6d0-997b43dfc182" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/3d663724-d368-4626-b6d0-997b43dfc182" />
 
 4. **Oil prices tracked access to the strait.** Brent averaged ~50% above its pre-war level in the early war, eased to ~14% during the June ceasefire, and rose to ~44% in the late war (peak ~$111/bbl), though prices were already rising before the war.
 
-<img width="100%" src="https://github.com/user-attachments/assets/da1840f2-e8c4-4fd8-b28e-483185bcff55" />
+<img width="50%" src="https://github.com/user-attachments/assets/da1840f2-e8c4-4fd8-b28e-483185bcff55" />
 
 5. **Global supply chain pressure rose sharply and stayed elevated.** The NY Fed's GSCPI held within about ±0.35 standard deviations of its historical average through most of 2025, rose to ~+0.5 by December 2025, then nearly tripled to ~+1.7 by April 2026. It eased to just under +1 during the June ceasefire and has stayed between +1 and +1.5 since, with a slight downward trend. The war compounded pressure that was already building, rather than causing it alone. For reference, the index peaked above +4 during COVID.
 
