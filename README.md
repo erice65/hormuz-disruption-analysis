@@ -48,6 +48,9 @@ The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was f
 <img width="842" height="470" alt="image" src="https://github.com/user-attachments/assets/8375b112-cb26-4e15-8c66-cfc4dbf27cba" />
 
 3. **Asia absorbed the supply loss.** Malacca Strait tanker transits stayed ~15–17 per day below adjusted 2025 levels all year (~20%), while tanker tonnage fell 31–37%, meaning the largest, fully loaded tankers carrying Gulf crude to Asia were disproportionately lost.
+
+<img width="989" height="790" alt="image" src="https://github.com/user-attachments/assets/3d663724-d368-4626-b6d0-997b43dfc182" />
+
 4. **Oil prices tracked access to the strait.** Brent averaged ~50% above its pre-war level in the early war, eased to ~14% during the ceasefire, and rose to ~44% in the late war (peak ~$111/bbl). The GSCPI jumped from ~+0.6 to ~+1.7 standard deviations and remained elevated, though both had already been rising before the war.
 5. **The disruption spread to non-oil trade in the late war.** Cargo tonnage fell 16–23% on major routes (Malacca, Cape of Good Hope, Panama, Bab el-Mandeb) in the second half of 2026, while container freight rates roughly doubled from mid-May onward (Drewry WCI). This is consistent with higher shipping costs reducing trade, though other 2026 factors may also contribute.
 
