@@ -40,16 +40,16 @@ The 2026 conflict began on **Feb 28, 2026**. A short-lived April ceasefire was f
 - **Brent week 9:** counted as pre-war, since its trading days (Feb 23–27) all fall before the war began.
   
 ## Key Findings
-<img width="841" height="547" alt="image" src="https://github.com/user-attachments/assets/ad97ef8f-31a5-4d3c-8d6a-6940641ef557" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ad97ef8f-31a5-4d3c-8d6a-6940641ef557" />
 
 1. **Hormuz closure was near-total and persistent.** Tanker transits fell ~87% (≈48 fewer per day) and tanker tonnage ~90%, with cargo traffic down a similar 85–90%. Traffic briefly returned during the ceasefire (~30% of normal tonnage) but has not recovered since it collapsed.
 2. **Substitute routes surged briefly and replaced only a small share.** Yucatan, Cape of Good Hope, and Panama tanker traffic rose in the early war (at most ≈+12 tankers/day combined vs. ≈48 lost at Hormuz) but returned close to 2025 levels by the late war. The Cape surge was mostly in ship counts (+26%) rather than oil carried (+8%), and the data did not support large-scale rerouting of Saudi oil via the Red Sea.
 
-<img width="842" height="470" alt="image" src="https://github.com/user-attachments/assets/8375b112-cb26-4e15-8c66-cfc4dbf27cba" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8375b112-cb26-4e15-8c66-cfc4dbf27cba" />
 
 3. **Asia absorbed the supply loss.** Malacca Strait tanker transits stayed ~15–17 per day below adjusted 2025 levels all year (~20%), while tanker tonnage fell 31–37%, meaning the largest, fully loaded tankers carrying Gulf crude to Asia were disproportionately lost.
 
-<img width="989" height="790" alt="image" src="https://github.com/user-attachments/assets/3d663724-d368-4626-b6d0-997b43dfc182" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3d663724-d368-4626-b6d0-997b43dfc182" />
 
 4. **Oil prices tracked access to the strait.** Brent averaged ~50% above its pre-war level in the early war, eased to ~14% during the ceasefire, and rose to ~44% in the late war (peak ~$111/bbl). The GSCPI jumped from ~+0.6 to ~+1.7 standard deviations and remained elevated, though both had already been rising before the war.
 5. **The disruption spread to non-oil trade in the late war.** Cargo tonnage fell 16–23% on major routes (Malacca, Cape of Good Hope, Panama, Bab el-Mandeb) in the second half of 2026, while container freight rates roughly doubled from mid-May onward (Drewry WCI). This is consistent with higher shipping costs reducing trade, though other 2026 factors may also contribute.
